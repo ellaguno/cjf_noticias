@@ -165,6 +165,10 @@ npm run test:coverage  # Tests with coverage report
 
 Please read the [Developer Guide](docs/developer-guide.md) for details on our code of conduct and the process for submitting pull requests.
 
+## Support this project
+
+☕ If you find this project useful, you can support it: [buy me a coffee](https://buymeacoffee.com/ellaguno).
+
 ## License
 
 This project is licensed under the ISC License - see the LICENSE file for details.
